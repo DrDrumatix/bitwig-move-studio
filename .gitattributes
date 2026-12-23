@@ -1,0 +1,13 @@
+* text=auto
+*.java text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.png binary
+
+*.mp4 export-ignore
+*.mov export-ignore
+*.webm export-ignore
+*.m4v export-ignore
+*.mkv export-ignore
+*.avi export-ignore
