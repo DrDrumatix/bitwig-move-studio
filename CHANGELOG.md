@@ -1,19 +1,10 @@
 # Release notes
 
-## 1.0.2
+## 0.99.0 · Beta for macOS
 
-- Renamed the extension and guides to Bitwig Move Studio. The controller ID, mappings and preference keys are unchanged.
-- When upgrading, keep the controller entry in Bitwig and move the previous extension file outside Extensions before installing the new file.
+This beta brings the development builds together under the Bitwig Move Studio name. The controller ID, mappings and preference keys are unchanged. Version 1.0 is planned after Bitwig Studio 6.3 is released and compatibility is verified.
 
-## 1.0.1
-
-- The Arrange View mute and solo overlays now show `TRACK BUTTONS`.
-- When the Volume encoder has no target, the display reads `CLICK A PARAMETER` / `IN BITWIG`.
-- All mappings and preferences are unchanged. All 192 automated checks passed. Hardware acceptance was performed on 1.0.0.
-
-## 1.0.0
-
-First stable version of Bitwig Move Studio for Ableton Move and Bitwig Studio on macOS.
+### Features
 
 - Play In-Key, Chromatic and Piano layouts, or use the left 4 × 4 pads with Drum Machine.
 - Sequence drum hits and melodic chords. Adjust velocity, length and timing on individual steps.
@@ -24,7 +15,7 @@ First stable version of Bitwig Move Studio for Ableton Move and Bitwig Studio on
 
 ### Compatibility and limits
 
-- Validated on macOS with Bitwig Studio 6.2 Beta 3 and API 26 (beta). Other systems and Bitwig versions are unverified.
+- Built on macOS with Bitwig Studio 6.2 Beta 3. All 193 automated checks passed. Controller API 26 is required and the beta API opt-in remains enabled. Other systems and Bitwig versions are unverified.
 - Some commands check up to 64 tracks or scenes. BANK LIMIT indicates the controller could not safely check the entire target range.
 - For Clip Launcher overdub, arm only the target track. Automation Arm controls Automation Write for the Arranger.
 - Some OLED characters are replaced with a question mark. A chord deletion can require several Undo actions.

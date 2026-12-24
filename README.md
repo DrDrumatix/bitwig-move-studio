@@ -1,5 +1,9 @@
 # Bitwig Move Studio
 
+**0.99.0 · Beta for macOS**
+
+Version 1.0 is planned after Bitwig Studio 6.3 is released and compatibility is verified.
+
 Play instruments, sequence drums and chords, and launch clips in **Bitwig Studio** from **Ableton Move**. Bitwig Move Studio runs inside Bitwig as a Java controller extension. It uses Move’s Control Live Mode over USB-C and needs no companion app.
 
 **[Installation](docs/INSTALL.md)** · [Controller map](docs/Controller-map.pdf) · [User manual](docs/User-manual.pdf)
@@ -8,14 +12,14 @@ Play instruments, sequence drums and chords, and launch clips in **Bitwig Studio
 
 ## Get started on macOS
 
-In **Releases**, open **v1.0.2** and download **Bitwig-Move-Studio-1.0.2-macOS.zip** under **Assets**. The source archives are for developers.
+In **Releases**, open **v0.99.0** and download **Bitwig-Move-Studio-0.99.0-macOS.zip** under **Assets**. The source archives are for developers.
 
 1. Save your work, quit Bitwig and close Ableton Live. Unzip the download.
 2. If upgrading, move the old extension file outside Extensions and keep the existing controller entry. Copy only `Bitwig Move Studio.bwextension` into `~/Documents/Bitwig Studio/Extensions/`.
 3. Connect Move with a USB-C data cable. From Standalone Mode, hold **Shift** and tap **Step 2** on the **Step sequencer**. Release Shift, choose **Control Live** and press the wheel.
 4. Open Bitwig and check **Settings → Controllers → Bitwig Move Studio**. Use **Ableton Move Live Port** for both MIDI directions and **Move Display** for the screen.
 
-**Tested with Bitwig Studio 6.2 Beta 3 on macOS, controller API 26 (beta).** Other Bitwig versions and operating systems are unverified. See [setup and troubleshooting](docs/INSTALL.md) for port conflicts, updating and rollback.
+**Development and test environment** — Bitwig Studio 6.2 Beta 3 on macOS. This build requires controller API 26 and retains the beta API opt-in. Other Bitwig versions and operating systems are unverified. See [setup and troubleshooting](docs/INSTALL.md) for port conflicts, updating and rollback.
 
 ## Move modes and Bitwig views
 
