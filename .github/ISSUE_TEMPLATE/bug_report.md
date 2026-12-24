@@ -9,7 +9,8 @@ about: Report unexpected Bitwig Move Studio behaviour
 - Bitwig version and build
 - macOS version
 - Move firmware version
-- Move mode and Bitwig view
+- Move mode (Note Mode or Session Mode) and pad layout
+- Bitwig Studio view (Arrange View, Mix View or Edit View)
 - USB connection and display status
 
 ## Steps to reproduce
