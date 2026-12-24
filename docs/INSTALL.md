@@ -4,18 +4,18 @@
 
 ## Before you start
 
-You need Ableton Move, a USB-C cable that carries data and Bitwig Studio. Version 1.0.2 was built and tested offline with **Bitwig Studio 6.2 Beta 3 on macOS** and declares **controller API 26 (beta)**. Other combinations have not been validated. Bitwig runs the extension directly. You can leave Ableton Live closed.
+You need Ableton Move, a USB-C cable that carries data and Bitwig Studio. The 0.99.0 beta was built and tested offline with **Bitwig Studio 6.2 Beta 3 on macOS** and requires **controller API 26** with the beta opt-in enabled. Other combinations have not been validated. Bitwig runs the extension directly. You can leave Ableton Live closed.
 
 ## Download and check the release
 
-1. In the repository’s **Releases**, open **v1.0.2**. Under **Assets**, download `Bitwig-Move-Studio-1.0.2-macOS.zip`. The automatically generated source archives contain developer files.
+1. In the repository’s **Releases**, open **v0.99.0**. Under **Assets**, download `Bitwig-Move-Studio-0.99.0-macOS.zip`. The automatically generated source archives contain developer files.
 2. Optionally download the matching `.zip.sha256` file to the same folder. In Terminal, from that folder, run the following command.
 
 ```sh
-shasum -a 256 -c Bitwig-Move-Studio-1.0.2-macOS.zip.sha256
+shasum -a 256 -c Bitwig-Move-Studio-0.99.0-macOS.zip.sha256
 ```
 
-Expect `Bitwig-Move-Studio-1.0.2-macOS.zip: OK`. If the check fails, download the files again before proceeding.
+Expect `Bitwig-Move-Studio-0.99.0-macOS.zip: OK`. If the check fails, download the files again before proceeding.
 
 ## Install or update
 
@@ -39,7 +39,7 @@ Open **Settings → Controllers**. If the controller is missing, use **Add Contr
 | MIDI input | Ableton Move Live Port |
 | MIDI output | Ableton Move Live Port |
 | USB display | Move Display |
-| Version | 1.0.2 |
+| Version | 0.99.0 |
 | Live ports | Control Live |
 | Display | Connected, 128 × 64 |
 
