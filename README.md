@@ -17,11 +17,22 @@ In **Releases**, open **v1.0.2** and download **Bitwig-Move-Studio-1.0.2-macOS.z
 
 **Tested with Bitwig Studio 6.2 Beta 3 on macOS, controller API 26 (beta).** Other Bitwig versions and operating systems are unverified. See [setup and troubleshooting](docs/INSTALL.md) for port conflicts, updating and rollback.
 
+## Move modes and Bitwig views
+
+Press **Note/Session** to switch Move between **Note Mode** and **Session Mode**. Hold **Shift** and press **Note/Session** to switch Bitwig between **Arrange View** and **Mix View**. Move stays in the same mode.
+
+In Session Mode, the pads follow Bitwig’s [Clip Launcher](https://www.bitwig.com/userguide/latest/the_clip_launcher/). The same clip slot appears at a different pad position when you switch views.
+
+| Bitwig view | Move pad grid | Four track buttons |
+| --- | --- | --- |
+| Arrange View | 4 tracks down × 8 scenes across | Select tracks |
+| [Mix View](https://www.bitwig.com/userguide/latest/the_mix_view/) | 8 tracks across × 4 scenes down | Launch scenes |
+
 ## Find the controls
 
 - **Wheel** means the large control below the display. Turn it to browse and press it to confirm.
 - **Encoders** are the eight controls above the pads. The **Volume encoder** is the separate one at the top right.
-- **Track buttons** are the four buttons to the left of the pads. In Mix they launch scenes. In Arrange they select tracks.
+- **Track buttons** are the four buttons to the left of the pads. Count them from top to bottom.
 - **Step sequencer** means the row of 16 step buttons below the pads. Count from the left. In Split, use the upper pad rows for chord steps.
 - **Note/Session toggle** switches pad modes. Hold Shift while pressing it to change Bitwig’s view.
 
@@ -37,9 +48,9 @@ The [Ableton Move manual](https://www.ableton.com/en/move/manual/) names the phy
 | Edit a step | Hold it and turn the Volume encoder for velocity or the wheel for length. Tap the left or right arrow button to nudge. |
 | Control devices | Turn the wheel in Note Mode to browse devices. Shift + left or right arrow changes Remote Controls pages. |
 | Adjust a parameter | Click a supported Bitwig parameter, move the pointer away and turn Move’s Volume encoder. |
-| Launch clips | Press the Note/Session toggle. Arrange shows four tracks and eight scenes. Mix shows eight tracks and four scenes. |
-| Mix tracks | In Mix Session, the eight encoders control track volumes. Use odd-numbered step buttons to select tracks and even-numbered buttons to stop clips. The four track buttons launch entire scenes. |
-| Record ideas | Capture a recent phrase or overdub a playing MIDI clip with Shift + Record. Arm only the target track for overdub. |
+| Launch clips | Enter Session Mode and tap a filled pad to launch its clip. Shift + pad selects a slot without launching it. |
+| Mix tracks | In Session Mode with Mix View open, the eight encoders control track volumes. Use odd-numbered step buttons to select tracks and even-numbered buttons to stop clips. The four track buttons launch entire scenes. |
+| Record ideas | Press Capture to save a recent phrase. Press Shift + Record to overdub a playing MIDI clip. Arm only the target track for overdub. |
 
 ## Try it without recording
 
