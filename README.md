@@ -1,6 +1,6 @@
-# Bitwig Move Studio
+# Bitwig Move Studio (Beta)
 
-**0.99.0 · Beta for macOS**
+**0.99.0 · Beta, built and tested on Mac only. Send me any bugs and feature requests and I'll fix or see about adding them respectively.**
 
 Version 1.0 is planned after Bitwig Studio 6.3 is released and compatibility is verified.
 
@@ -10,7 +10,7 @@ Play instruments, sequence drums and chords, and launch clips in **Bitwig Studio
 
 ![Bitwig Move Studio on Ableton Move](media/Bitwig-Move-Studio-Thumbnail.png)
 
-## Get started on macOS
+## Get started
 
 In **Releases**, open **v0.99.0** and download **Bitwig-Move-Studio-0.99.0-macOS.zip** under **Assets**. The source archives are for developers.
 
