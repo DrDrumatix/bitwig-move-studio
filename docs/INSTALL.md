@@ -43,7 +43,7 @@ Open **Settings → Controllers**. If the controller is missing, use **Add Contr
 | Live ports | Control Live |
 | Display | Connected, 128 × 64 |
 
-With transport stopped, hold Shift to check the shortcut lights. Release Shift. Press the Note/Session toggle twice with a pause to check the two layouts. For a first recording, follow [page 1 of the manual](User-manual.pdf).
+With transport stopped, hold Shift to check the shortcut lights. Release Shift. Press the Note/Session toggle to enter Session Mode, then press it again for Note Mode. Shift + Note/Session switches Bitwig between Arrange View and Mix View. For a first recording, follow [page 1 of the manual](User-manual.pdf).
 
 ## Troubleshooting
 
