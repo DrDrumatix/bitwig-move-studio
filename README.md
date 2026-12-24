@@ -51,7 +51,7 @@ The [Ableton Move manual](https://www.ableton.com/en/move/manual/) names the phy
 | Write chords | Press Shift + Step 4 on a melodic track. Play notes below and place chords on the upper two rows. |
 | Edit a step | Hold it and turn the Volume encoder for velocity or the wheel for length. Tap the left or right arrow button to nudge. |
 | Control devices | Turn the wheel in Note Mode to browse devices. Shift + left or right arrow changes Remote Controls pages. |
-| Adjust a parameter | Click a supported Bitwig parameter, move the pointer away and turn Move’s Volume encoder. |
+| Adjust last selected parameter | Click a supported Bitwig parameter, and turn Move’s Volume encoder. |
 | Launch clips | Enter Session Mode and tap a filled pad to launch its clip. Shift + pad selects a slot without launching it. |
 | Mix tracks | In Session Mode with Mix View open, the eight encoders control track volumes. Use odd-numbered step buttons to select tracks and even-numbered buttons to stop clips. The four track buttons launch entire scenes. |
 | Record ideas | Press Capture to save a recent phrase. Press Shift + Record to overdub a playing MIDI clip. Arm only the target track for overdub. |
